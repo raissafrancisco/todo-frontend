@@ -1,16 +1,37 @@
-# React + Vite
+# To-Do List — Frontend (React)
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Interface em React para consumir a API de tarefas, construída como projeto de estudo para praticar os fundamentos de front-end antes do MBA em Engenharia de Software (Impacta).
 
-Currently, two official plugins are available:
+🔗 Backend deste projeto: [todo-crud](https://github.com/raissafrancisco/todo-crud)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Tecnologias
 
-## React Compiler
+- React
+- Vite
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Funcionalidades
 
-## Expanding the Oxlint configuration
+- Listar tarefas existentes
+- Criar uma nova tarefa
+- Marcar/desmarcar tarefa como concluída
+- Excluir tarefa
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Como rodar
+
+Este frontend depende da API do backend rodando em paralelo.
+
+1. Suba o backend primeiro (veja o [repositório da API](https://github.com/raissafrancisco/todo-crud))
+2. Depois, neste projeto:
+
+\`\`\`bash
+npm install
+npm run dev
+\`\`\`
+
+A aplicação roda em `http://localhost:5173`.
+
+## Aprendizados deste projeto
+
+- Consumo de uma API REST com `fetch` (GET, POST, PUT, DELETE)
+- Gerenciamento de estado com `useState` e `useEffect`
+- Comunicação entre dois projetos separados (frontend e backend) via CORS
